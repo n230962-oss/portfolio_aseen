@@ -1,0 +1,142 @@
+h1{
+    position: absolute;
+    top: 40%;
+    left: 0;
+}
+h5{
+    position:absolute;
+    top: 50%;
+    left:0;
+}
+h4{
+    position: absolute;
+    top: 30%;
+    left: 0;
+}
+h2{
+    text-align: end;
+}
+nav {
+    display: flex;
+    justify-content:center ;
+    align-items: center;
+    background-color: black;
+    padding: 20px;
+}
+nav a{
+    color:white;
+    text-decoration: none;
+    padding:0 25px;
+    border-right: 1px solid white;
+}
+nav a:last-child {
+    border-right: none;
+}
+
+nav a:hover{
+    color:violet;
+}
+h1, h4, h5 {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    line-height: 3;
+}
+
+h4 {
+    line-height: 9;
+}
+
+h5 {
+    line-height: 1.2;
+}
+a button {
+    background-color: black;
+    color: white;
+    padding: 12px 25px;
+    border: 1px solid white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+#aboutme {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 10%;
+    background: black;
+    color: white;
+    gap: 50px;
+    width: 115%;
+}
+
+.aboutme-image {
+    width: 70%;
+}
+
+.aboutme-image img {
+    width: 900px;
+    height: 600px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.aboutme-content {
+    width: 200%;
+    display:flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.aboutme-content h2 {
+    font-size: 45px;
+    text-decoration: dotted;
+    margin-bottom: 20px;
+}
+
+.aboutme-content p {
+    font-size: 20px;
+    line-height: 1.7;
+    color: #ccc;
+}
+
+#home {
+    min-height: 100vh;
+    scroll-margin-top: 70px;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    min-height: 100vh;
+    padding: 80px 10%;
+    box-sizing: border-box;
+}
+ button {
+    background-color: black;
+    color: white;
+    padding: 16px 25px;
+    border: 1px solid white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#skills {
+    height: auto;
+    min-height: auto;
+    margin-top: 0px;
+}
+#projects{
+
+       height: auto;
+    min-height: auto;
+}
+#contact{
+     height: auto;
+    min-height: auto;
+    
+}
